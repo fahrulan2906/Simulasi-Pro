@@ -1,0 +1,6 @@
+{
+  "name": "Simulasi Tes Profiling ASN",
+  "description": "Aplikasi simulasi Computer Assisted Test (CAT) 40 soal Profiling ASN untuk Pengawas Sekolah dengan batas waktu 60 detik per soal dan laporan evaluasi jawaban benar dan salah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
